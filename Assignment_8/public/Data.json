@@ -1,0 +1,206 @@
+[
+  {
+    "product_id": "1",
+    "product_title": "Dell Inspiron 15",
+    "product_image": "https://i.ibb.co/207dhfF5/Xinji-Nothing-3-Smart-Watch-removebg-preview.png",
+    "category": "laptop",
+    "price": 699.99,
+    "description": "A reliable everyday laptop with solid performance and build quality.",
+    "Specification": [
+      "Intel Core i5 11th Gen",
+      "8GB RAM",
+      "512GB SSD",
+      "15.6-inch FHD Display",
+      "Windows 11 Home"
+    ],
+    "availability": true,
+    "rating": 4.3
+  },
+  {
+    "product_id": "2",
+    "product_title": "Samsung Galaxy S24",
+    "product_image": "https://i.ibb.co/207dhfF5/Xinji-Nothing-3-Smart-Watch-removebg-preview.png",
+    "category": "laptop",
+    "price": 999.99,
+    "description": "The latest flagship with powerful performance and stunning camera.",
+    "Specification": [
+      "Snapdragon 8 Gen 2",
+      "12GB RAM",
+      "256GB Storage",
+      "6.7-inch AMOLED 120Hz",
+      "5000mAh Battery"
+    ],
+    "availability": true,
+    "rating": 4.7
+  },
+  {
+    "product_id": "3",
+    "product_title": "MacBook Pro M3",
+    "product_image": "https://i.ibb.co/207dhfF5/Xinji-Nothing-3-Smart-Watch-removebg-preview.png",
+    "category": "laptop",
+    "price": 2199.99,
+    "description": "The ultimate pro laptop with the Apple M3 chip and Liquid Retina XDR display.",
+    "Specification": [
+      "Apple M3 Pro chip",
+      "16GB Unified Memory",
+      "1TB SSD",
+      "14.2-inch Liquid Retina XDR",
+      "macOS Sonoma"
+    ],
+    "availability": true,
+    "rating": 4.8
+  },
+  {
+    "product_id": "4",
+    "product_title": "Apple iPad Air (5th Gen)",
+    "product_image": "https://i.ibb.co/207dhfF5/Xinji-Nothing-3-Smart-Watch-removebg-preview.png",
+    "category": "tablet",
+    "price": 599.99,
+    "description": "Lightweight and powerful for productivity and entertainment.",
+    "Specification": [
+      "Apple M1 Chip",
+      "10.9-inch Liquid Retina Display",
+      "64GB Storage",
+      "Touch ID",
+      "iPadOS 17"
+    ],
+    "availability": false,
+    "rating": 4.5
+  },
+  {
+    "product_id": "5",
+    "product_title": "HP Pavilion x360",
+    "product_image": "https://i.ibb.co/207dhfF5/Xinji-Nothing-3-Smart-Watch-removebg-preview.png",
+    "category": "laptop",
+    "price": 799.0,
+    "description": "A sleek 2-in-1 laptop built for flexibility.",
+    "Specification": [
+      "Intel Core i7 12th Gen",
+      "16GB RAM",
+      "512GB SSD",
+      "14-inch Touchscreen",
+      "Windows 11"
+    ],
+    "availability": true,
+    "rating": 4.2
+  },
+  {
+    "product_id": "6",
+    "product_title": "iPhone 15 Pro",
+    "product_image": "https://i.ibb.co/207dhfF5/Xinji-Nothing-3-Smart-Watch-removebg-preview.png",
+    "category": "laptop",
+    "price": 1099.99,
+    "description": "The most advanced iPhone yet with titanium frame.",
+    "Specification": [
+      "A17 Pro chip",
+      "6.1-inch OLED Display",
+      "128GB Storage",
+      "Triple 48MP Cameras",
+      "iOS 17"
+    ],
+    "availability": true,
+    "rating": 4.9
+  },
+  {
+    "product_id": "7",
+    "product_title": "Apple Watch Series 9",
+    "product_image": "https://i.ibb.co/207dhfF5/Xinji-Nothing-3-Smart-Watch-removebg-preview.png",
+    "category": "laptop",
+    "price": 399.99,
+    "description": "Advanced health features with always-on Retina display.",
+    "Specification": [
+      "S9 chip",
+      "Blood Oxygen Sensor",
+      "Sleep Tracking",
+      "GPS + Cellular",
+      "watchOS 10"
+    ],
+    "availability": true,
+    "rating": 4.6
+  },
+  {
+    "product_id": "8",
+    "product_title": "Logitech MX Master 3S Mouse",
+    "product_image": "https://i.ibb.co/207dhfF5/Xinji-Nothing-3-Smart-Watch-removebg-preview.png",
+    "category": "accessories",
+    "price": 99.99,
+    "description": "Ergonomic productivity mouse with quiet clicks and fast scrolling.",
+    "Specification": [
+      "MagSpeed Scroll Wheel",
+      "4000 DPI Sensor",
+      "Bluetooth & USB Receiver",
+      "Customizable Buttons",
+      "USB-C Rechargeable"
+    ],
+    "availability": true,
+    "rating": 4.8
+  },
+  {
+    "product_id": "9",
+    "product_title": "Samsung Galaxy Tab S9",
+    "product_image": "https://i.ibb.co/207dhfF5/Xinji-Nothing-3-Smart-Watch-removebg-preview.png",
+    "category": "tablet",
+    "price": 849.99,
+    "description": "High-performance Android tablet with AMOLED display and S Pen.",
+    "Specification": [
+      "Snapdragon 8 Gen 2",
+      "11-inch Dynamic AMOLED 2X",
+      "256GB Storage",
+      "8GB RAM",
+      "Android 14"
+    ],
+    "availability": true,
+    "rating": 4.4
+  },
+  {
+    "product_id": "10",
+    "product_title": "MacBook Air M2",
+    "product_image": "https://i.ibb.co/207dhfF5/Xinji-Nothing-3-Smart-Watch-removebg-preview.png",
+    "category": "macbook",
+    "price": 1199.99,
+    "description": "Thin and light with powerful Apple M2 chip.",
+    "Specification": [
+      "Apple M2 chip",
+      "13.6-inch Retina Display",
+      "8GB RAM",
+      "256GB SSD",
+      "macOS Ventura"
+    ],
+    "availability": false,
+    "rating": 4.6
+  },
+  {
+    "product_id": "11",
+    "product_title": "Samsung Galaxy Watch 6",
+    "product_image": "https://i.ibb.co/207dhfF5/Xinji-Nothing-3-Smart-Watch-removebg-preview.png",
+    "category": "smartwatch",
+    "price": 349.99,
+    "description": "Smart fitness tracking and personalized health insights.",
+    "Specification": [
+      "Exynos W930",
+      "1.5GB RAM",
+      "16GB Storage",
+      "Wear OS 4",
+      "SpO2 & ECG Sensors"
+    ],
+    "availability": true,
+    "rating": 4.3
+  },
+  {
+    "product_id": "12",
+    "product_title": "Anker 737 Power Bank",
+    "product_image": "https://i.ibb.co/207dhfF5/Xinji-Nothing-3-Smart-Watch-removebg-preview.png",
+    "category": "accessories",
+    "price": 139.99,
+    "description": "High-capacity power bank with fast charging support.",
+    "Specification": [
+      "PowerCore 24K",
+      "140W USB-C Output",
+      "Smart Display",
+      "Multiple Device Charging",
+      "Li-ion Battery"
+    ],
+    "availability": true,
+    "rating": 4.7
+  }
+]

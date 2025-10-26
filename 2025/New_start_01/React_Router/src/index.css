@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --font-primary: "poppins", "sans-serif";
+
+  --color-primary: red;
+  --color-secondary: green;
+  --color-accesnt: yellow;
+  --color-text: teal;
+  --color-button: Orange;
+  --color-line: gray;
+}

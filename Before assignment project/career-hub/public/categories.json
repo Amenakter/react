@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "logo": "https://i.ibb.co.com/f5xh72c/Group-10024.png",
+    "category_name": "Account & Finance",
+    "availability": "300 Jobs Available"
+  },
+  {
+    "id": 2,
+    "logo": "https://i.ibb.co.com/FLBWSYbv/Group-10023.png",
+    "category_name": "Creative Design",
+    "availability": "100+ Jobs Available"
+  },
+  {
+    "id": 3,
+    "logo": "https://i.ibb.co.com/gZXs9h46/Group-13.png",
+    "category_name": "Marketing & Sales",
+    "availability": "150 Jobs Available"
+  },
+  {
+    "id": 4,
+    "logo": "https://i.ibb.co.com/JW4jDshW/Group-10025.png",
+    "category_name": "Engineering Job",
+    "availability": "224 Jobs Available"
+  }
+]
